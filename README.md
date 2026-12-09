@@ -34,6 +34,8 @@ An end-to-end computer vision project that classifies **43 German traffic sign c
 ├── requirements.txt        # Python dependencies
 └── README.md
 
+---
+
 ## Demo Screenshots
 
 ### Real-Time Prediction & Confidence Thresholding
