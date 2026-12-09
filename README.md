@@ -22,18 +22,6 @@ An end-to-end computer vision project that classifies **43 German traffic sign c
 1. **Preprocessing:** Resized input images to uniform dimensions, normalized pixel values (`[0, 1]`), and applied one-hot encoding across all 43 classes.
 2. **CNN Architecture:** 4-layer Convolutional Neural Network incorporating convolutional feature extraction blocks, pooling layers, dropout regularization to prevent overfitting, and a softmax classification head.
 3. **Evaluation:** Validated on a held-out test set using overall accuracy, per-class precision/recall, and confusion matrix error analysis.
-
----
-
-## Repository Structure
-```text
-├── app.py                  # Streamlit web application for real-time inference
-├── run_app.bat             # Windows quick-launch script
-├── models/                 # Saved TensorFlow/Keras model weights (.h5 / .keras)
-├── notebooks/              # Data exploration, model training, and evaluation notebooks
-├── requirements.txt        # Python dependencies
-└── README.md
-
 ---
 
 ## Demo Screenshots
@@ -44,3 +32,14 @@ An end-to-end computer vision project that classifies **43 German traffic sign c
 
 ### Input Validation / Low-Confidence Handling
 ![Input Validation Demo](assets/validation_demo01.png, assets/validation_demo02.png, assets/validation_demo03.png, assets/validation_demo04.png)
+
+---
+
+## Web App Repository Structure
+```text
+├── app.py                  # Streamlit web application for real-time inference
+├── run_app.bat             # Windows quick-launch script
+├── models/                 # Saved TensorFlow/Keras model weights (.h5 / .keras)
+├── notebooks/              # Data exploration, model training, and evaluation notebooks
+├── requirements.txt        # Python dependencies
+└── README.md
