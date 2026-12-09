@@ -1,12 +1,35 @@
-# gtsrb-traffic-sign-image-detection
+# Traffic Sign Image Classification (GTSRB CNN + Streamlit App)
 
-## Prerequisites
-- **Python 3.13** (Required for TensorFlow compatibility)
+An end-to-end computer vision project that classifies **43 German traffic sign categories** using a custom Convolutional Neural Network (CNN) built in TensorFlow/Keras, deployed via an interactive Streamlit web application with production-style input validation and confidence thresholding.
 
-## Quick Start Instructions
-1. Extract all files from `traffic_sign_classifier_app.zip` into a single folder.
-2. Open a terminal in that folder and install dependencies using Python 3.13:
-   ```bash
-   py -3.13 -m pip install -r requirements.txt
+---
 
-## For the full user's guide, please refer to the AIS INFO813 project report
+## Project Highlights
+* **Model Performance:** Achieved **99.33% test accuracy** across 43 traffic sign classes on the German Traffic Sign Recognition Benchmark (GTSRB) dataset.
+* **Production-Minded Inference:** Implemented a **four-tier confidence thresholding system** to handle low-certainty predictions safely rather than blindly returning top-1 guesses.
+* **Input Guardrails:** Added client-side file validation (format checks and a **20 MB file size cap**) to prevent runtime errors during image upload.
+
+---
+
+## Tech Stack
+* **Deep Learning & ML:** Python, TensorFlow, Keras, Scikit-learn, NumPy, Pandas
+* **Image Processing:** OpenCV / Pillow
+* **Web Application:** Streamlit
+
+---
+
+## Model Architecture & Pipeline
+1. **Preprocessing:** Resized input images to uniform dimensions, normalized pixel values (`[0, 1]`), and applied one-hot encoding across all 43 classes.
+2. **CNN Architecture:** 4-layer Convolutional Neural Network incorporating convolutional feature extraction blocks, pooling layers, dropout regularization to prevent overfitting, and a softmax classification head.
+3. **Evaluation:** Validated on a held-out test set using overall accuracy, per-class precision/recall, and confusion matrix error analysis.
+
+---
+
+## Repository Structure
+```text
+├── app.py                  # Streamlit web application for real-time inference
+├── run_app.bat             # Windows quick-launch script
+├── models/                 # Saved TensorFlow/Keras model weights (.h5 / .keras)
+├── notebooks/              # Data exploration, model training, and evaluation notebooks
+├── requirements.txt        # Python dependencies
+└── README.md
