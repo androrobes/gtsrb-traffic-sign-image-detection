@@ -33,3 +33,12 @@ An end-to-end computer vision project that classifies **43 German traffic sign c
 ├── notebooks/              # Data exploration, model training, and evaluation notebooks
 ├── requirements.txt        # Python dependencies
 └── README.md
+
+## Demo Screenshots
+
+### Real-Time Prediction & Confidence Thresholding
+![Threshold Sensitivity Settings Demo](assets/demo00.png)
+![Traffic Sign Prediction Demo](assets/demo01.png, assets/demo02.png, assets/demo03.png)
+
+### Input Validation / Low-Confidence Handling
+![Input Validation Demo](assets/validation_demo01.png, assets/validation_demo02.png, assets/validation_demo03.png, assets/validation_demo04.png)
