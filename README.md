@@ -44,11 +44,9 @@ An end-to-end computer vision project that classifies **43 German traffic sign c
 
 ---
 
-## Web App Repository Structure
+## Web App Structure
 ```text
 ├── app.py                  # Streamlit web application for real-time inference
 ├── run_app.bat             # Windows quick-launch script
-├── models/                 # Saved TensorFlow/Keras model weights (.h5 / .keras)
-├── notebooks/              # Data exploration, model training, and evaluation notebooks
 ├── requirements.txt        # Python dependencies
 └── README.md
